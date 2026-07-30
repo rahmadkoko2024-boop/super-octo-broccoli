@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Kuliner Rumah Jogja</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🍜 Kuliner Rumah Jogja</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="menu-header">
+        <div class="container">
+            <h1>Daftar Menu Kami</h1>
+            <p>Pilih hidangan favorit Anda dari berbagai pilihan menu autentik Jogja</p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="menu-filter">
+        <div class="container">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="nasi">Nasi & Noodle</button>
+            <button class="filter-btn" data-filter="sup">Sup & Kuah</button>
+            <button class="filter-btn" data-filter="lauk">Lauk Pauk</button>
+            <button class="filter-btn" data-filter="minuman">Minuman</button>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-items-grid">
+                <!-- Nasi & Noodle -->
+                <div class="menu-detailed-item" data-category="nasi">
+                    <div class="item-image" style="background-color: #FFE5B4;">🍚</div>
+                    <div class="item-content">
+                        <h3>Nasi Kuning</h3>
+                        <p>Nasi kuning dengan santan dan rempah-rempah pilihan</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 18.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="nasi">
+                    <div class="item-image" style="background-color: #E8F5E9;">🍜</div>
+                    <div class="item-content">
+                        <h3>Mie Goreng Jawa</h3>
+                        <p>Mie goreng dengan bumbu khas Jawa yang pedas dan nikmat</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 22.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="nasi">
+                    <div class="item-image" style="background-color: #FFF3E0;">🍝</div>
+                    <div class="item-content">
+                        <h3>Nasi Goreng Istimewa</h3>
+                        <p>Nasi goreng dengan telur, ayam, dan sayuran segar</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 25.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sup & Kuah -->
+                <div class="menu-detailed-item" data-category="sup">
+                    <div class="item-image" style="background-color: #F3E5F5;">🥘</div>
+                    <div class="item-content">
+                        <h3>Soto Ayam Jogja</h3>
+                        <p>Soto ayam tradisional dengan kuah kuning yang gurih</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 25.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="sup">
+                    <div class="item-image" style="background-color: #FFEBEE;">🍲</div>
+                    <div class="item-content">
+                        <h3>Bakso Ayam Premium</h3>
+                        <p>Bakso ayam dalam kuah yang lezat dan menyegarkan</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 30.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="sup">
+                    <div class="item-image" style="background-color: #E0F2F1;">🥣</div>
+                    <div class="item-content">
+                        <h3>Rawon</h3>
+                        <p>Rawon khas dengan daging lunak dan kuah yang dalam</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 32.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lauk Pauk -->
+                <div class="menu-detailed-item" data-category="lauk">
+                    <div class="item-image" style="background-color: #FCE4EC;">🍗</div>
+                    <div class="item-content">
+                        <h3>Gudeg Ayam Lengkap</h3>
+                        <p>Gudeg dengan ayam goreng, telur, dan sambal krecek</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 45.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="lauk">
+                    <div class="item-image" style="background-color: #F1F8E9;">🥘</div>
+                    <div class="item-content">
+                        <h3>Gado-Gado Jogja</h3>
+                        <p>Gado-gado segar dengan bumbu kacang yang kaya</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 20.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="lauk">
+                    <div class="item-image" style="background-color: #FBE9E7;">🍖</div>
+                    <div class="item-content">
+                        <h3>Perkedel Goreng</h3>
+                        <p>Perkedel crispy dengan kentang pilihan</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 12.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minuman -->
+                <div class="menu-detailed-item" data-category="minuman">
+                    <div class="item-image" style="background-color: #E3F2FD;">🥤</div>
+                    <div class="item-content">
+                        <h3>Es Teh Manis</h3>
+                        <p>Teh dingin segar yang menyegarkan</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 8.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="minuman">
+                    <div class="item-image" style="background-color: #F3E5F5;">🧃</div>
+                    <div class="item-content">
+                        <h3>Jus Mangga</h3>
+                        <p>Jus mangga segar dari buah pilihan</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 15.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-detailed-item" data-category="minuman">
+                    <div class="item-image" style="background-color: #FFFDE7;">☕</div>
+                    <div class="item-content">
+                        <h3>Kopi Jogja</h3>
+                        <p>Kopi hitam khas Jogja yang nikmat</p>
+                        <div class="item-footer">
+                            <span class="price">Rp 12.000</span>
+                            <button class="btn-order">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kuliner Rumah Jogja</h3>
+                    <p>Nikmati cita rasa autentik Yogyakarta dengan kualitas terbaik dan pengiriman yang cepat.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak Kami</h4>
+                    <p>📍 Jl. Malioboro, Yogyakarta</p>
+                    <p>📞 (0274) 123-4567</p>
+                    <p>📧 info@kulinerjogja.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kuliner Rumah Jogja. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

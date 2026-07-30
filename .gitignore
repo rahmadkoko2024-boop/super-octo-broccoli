@@ -1,0 +1,24 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node modules (jika nanti menggunakan npm)
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+
+# Build files
+dist/
+build/
